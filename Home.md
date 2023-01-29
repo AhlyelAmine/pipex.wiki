@@ -1,4 +1,4 @@
-Welcome to the pipex wiki!
+Project structur
 ```
 /pipex         (root project folder)
     |
