@@ -1,4 +1,5 @@
 Welcome to the pipex wiki!
+```
 /pipex         (root project folder)
     |
     |____/bin        (the final executable file)
@@ -28,3 +29,4 @@ Welcome to the pipex wiki!
         |____/lib        (any library dependences)
         |
         |____Makefile    (make instructions file)
+```
